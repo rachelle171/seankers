@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sneakers Store - Home</title>
+    <link rel="stylesheet" href="sneahers.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <h1>Kick Zone</h1>
+            </div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="cart.php">Cart</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Welcome to the Best Sneakers Store!</h2>
+            <p>Find the perfect sneakers for every occasion.</p>
+            <button onclick="window.location.href='products.html'">Shop Now</button>
+        </div>
+    </section>
+
+    <section class="products">
+        <h2>Featured Sneakers</h2>
+        <div class="product-grid">
+            <div class="product">
+                <img src="1.jpg" alt="Sneaker 1">
+                <h3>Cool Sneaker 1</h3>
+                <p>$59.99</p>
+                <button onclick="addToCart('Cool Sneaker 1', 59.99)">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="2.jpg" alt="Sneaker 2">
+                <h3>Cool Sneaker 2</h3>
+                <p>$69.99</p>
+                <button onclick="addToCart('Cool Sneaker 2', 69.99)">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="3.jpg" alt="Sneaker 3">
+                <h3>Cool Sneaker 3</h3>
+                <p>$79.99</p>
+                <button onclick="addToCart('Cool Sneaker 3', 79.99)">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function addToCart(productName, price) {
+    let cart = JSON.parse(sessionStorage.getItem('cart')) || [];
+
+    cart.push({ name: productName, price: price });
+
+    sessionStorage.setItem('cart', JSON.stringify(cart));
+    
+    alert(productName + ' has been added to your cart!');
+}
+    </script>
+
+</body>
+</html>

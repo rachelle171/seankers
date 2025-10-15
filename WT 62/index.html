@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sneakers Collection</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .content {
+            margin: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .sneaker-card {
+            background-color: white;
+            width: 250px;
+            margin: 15px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        .sneaker-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        .sneaker-card h3 {
+            color: #333;
+            font-size: 1.5em;
+            margin: 10px 0;
+        }
+        .sneaker-card p {
+            color: #777;
+            font-size: 1.1em;
+        }
+        .price {
+            font-size: 1.2em;
+            color: #333;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #333;
+            color: white;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Our Sneakers Collection!</h1>
+        <p>Explore the latest and stylish sneakers to elevate your game!</p>
+    </header>
+
+    <div class="content">
+        <div class="sneaker-card">
+            <img src="W+AIR+MAX+270.png" alt="Sneaker 1">
+            <h3>Air Max 270</h3>
+            <p>Comfortable and stylish with a large visible air cushion in the sole for maximum comfort.</p>
+            <p class="price">$150.00</p>
+            <button onclick="addToCart('Sneaker 1', 150.00)">Add to Cart</button>
+        </div>
+
+        <div class="sneaker-card">
+            <img src="W+NIKE+REACTX+INFINITY+RUN+4.png" alt="Sneaker 2">
+            <h3>Nike React Infinity</h3>
+            <p>Engineered for comfort, designed for performance. Perfect for all-day wear and running.</p>
+            <p class="price">$135.00</p>
+            <button onclick="addToCart('Sneaker 2', 135.00)">Add to Cart</button>
+        </div>
+
+        <div class="sneaker-card">
+            <img src="8.jpg" alt="Sneaker 3">
+            <h3>Adidas Ultraboost</h3>
+            <p>The Ultraboost features unparalleled cushioning for those long walks or intense workouts.</p>
+            <p class="price">$180.00</p>
+            <button onclick="addToCart('Sneaker 3', 180.00)">Add to Cart</button>
+        </div>
+
+        <div class="sneaker-card">
+            <img src="4.jpg" alt="Sneaker 4">
+            <h3>Converse Chuck Taylor</h3>
+            <p>Iconic sneakers with timeless design and endless versatility, perfect for any casual look.</p>
+            <p class="price">$60.00</p>
+            <button onclick="addToCart('Sneaker 4', 60.00)">Add to Cart</button>
+        </div>
+
+        <div class="sneaker-card">
+            <img src="7" alt="Sneaker 4">
+            <h3>Air Joden 4</h3>
+            <p>Iconic sneakers with timeless design and endless versatility, perfect for any casual look.</p>
+            <p class="price">$60.00</p>
+            <button onclick="addToCart('Sneaker 4', 60.00)">Add to Cart</button>
+        </div>
+
+        <div class="sneaker-card">
+            <img src="6" alt="Sneaker 4">
+            <h3>  Adidas SAMBA OG</h3>
+            <p>Iconic sneakers with timeless design and endless versatility, perfect for any casual look.</p>
+            <p class="price">$60.00</p>
+            <button onclick="addToCart('Sneaker 4', 60.00)">Add to Cart</button>
+        </div>
+
+    </div>
+</body>
+</html>

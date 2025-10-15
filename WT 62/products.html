@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sneakers Collection - Products</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .product-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .product-card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .product-card:hover {
+            transform: scale(1.05);
+        }
+        .product-card img {
+            width: 100%;
+            height: auto;
+            border-bottom: 2px solid #f4f4f4;
+        }
+        .product-card h3 {
+            color: #333;
+            font-size: 1.5em;
+            margin: 15px 0;
+        }
+        .product-card p {
+            color: #777;
+            font-size: 1.1em;
+            padding: 0 15px;
+            margin-bottom: 20px;
+        }
+        .price {
+            font-size: 1.3em;
+            color: #333;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #333;
+            color: white;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sneakers Collection - Our Products</h1>
+        <p>Explore our latest and most stylish sneakers!</p>
+    </header>
+
+    <div class="product-container">
+        <div class="product-card">
+            <img src="W+AIR+MAX+270.png" alt="Sneaker 1">
+            <h3>Air Max 270</h3>
+            <p>Comfortable and stylish with a large visible air cushion in the sole for maximum comfort.</p>
+            <p class="price">$150.00</p>
+            <button onclick="addToCart('Sneaker 1',150.00)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="W+NIKE+REACTX+INFINITY+RUN+4.png" alt="Sneaker 2">
+            <h3>Nike React Infinity</h3>
+            <p>Engineered for comfort, designed for performance. Perfect for all-day wear and running.</p>
+            <p class="price">$135.00</p>
+            <button onclick="addToCart('Sneaker 2', 135.00)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="8.jpg" alt="Sneaker 3">
+            <h3>Adidas Ultraboost</h3>
+            <p>The Ultraboost features unparalleled cushioning for those long walks or intense workouts.</p>
+            <p class="price">$180.00</p>
+            <button onclick="addToCart('Cool Sneaker 3', 180.00)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="4.jpg" alt="Sneaker 4">
+            <h3>Converse Chuck Taylor</h3>
+            <p>Iconic sneakers with timeless design and endless versatility, perfect for any casual look.</p>
+            <p class="price">$60.00</p>
+            <button onclick="addToCart('Sneaker 4',60.00)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="RS-" alt="Sneaker 5">
+            <h3>Puma RS-X</h3>
+            <p>Sporty and stylish, these sneakers bring comfort and bold design for your everyday wear.</p>
+            <p class="price">$120.00</p>
+            <button onclick="addToCart('Sneaker 5', 120.00)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="new.jpeg" alt="Sneaker 6">
+            <h3>New Balance 990v5</h3>
+            <p>Classic running shoes that offer superior comfort, support, and a sleek design.</p>
+            <p class="price">$175.00</p>
+            <button onclick="addToCart('Sneaker 6',175.00)">Add to Cart</button>
+        </div>
+        
+        <div class="product-card">
+            <img src="9.jpg" alt="Sneaker 7">
+            <h3>Air Joden 1</h3>
+            <p>Classic running shoes that offer superior comfort, support, and a sleek design.</p>
+            <p class="price">$175.00</p>
+            <button onclick="addToCart('Sneaker 7', 175.00)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="10.jpg" alt="Sneaker 8">
+            <h3>Puma Enzo 2</h3>
+            <p>Classic running shoes that offer superior comfort, support, and a sleek design.</p>
+            <p class="price">$175.00</p>
+            <button onclick="addToCart('Sneaker 8',175.00)">Add to Cart</button>
+        </div>
+    </div>
+</body>
+</html>
